@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# ADK internal state
+.adk/
+
+# Generated outputs
+agent_teams/outputs/
+
+# OS files
+.DS_Store
+
+# Random images / scratch files
+image.png
